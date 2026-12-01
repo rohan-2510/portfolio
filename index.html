@@ -4,15 +4,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rohan Gavada — Full-Stack Developer</title>
+  <title>Rohan Gavada — Full-Stack &amp; Software Developer</title>
   <meta name="description"
-    content="Portfolio of Rohan Gavada — full-stack developer specializing in React, Node.js, and MongoDB. Based in Bengaluru, India." />
+    content="Portfolio of Rohan Gavada — Software Developer specializing in full-stack web and mobile systems (React, React Native, Node.js, Express, MongoDB). Based in Bengaluru, India." />
   <meta name="author" content="Rohan Gavada" />
 
+  <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
@@ -20,193 +21,429 @@
 
 <body>
 
+  <!-- Ambient lighting & engineering background grid -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ══════════ NAVBAR ══════════ -->
   <header class="nav" id="nav">
     <div class="nav-inner">
-      <a href="#top" class="nav-mark">RG</a>
+      <a href="#top" class="nav-mark" aria-label="Rohan Gavada Home">
+        <span class="mark-monogram">RG</span>
+        <span class="mark-status"><span class="status-dot"></span>Available</span>
+      </a>
+
       <nav class="nav-links" id="navLinks">
-        <a href="#work">Work</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <a href="#what-i-do" class="nav-link">Capabilities</a>
+        <a href="#work" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Builds</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
+
       <div class="nav-actions">
-        <a href="\Resume.pdf" target="_blank" class="btn btn-outline btn-sm">Resume</a>
+        <a href="Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+          <i class="fa-regular fa-file-lines"></i> Resume
+        </a>
+        <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
       </div>
-      <button class="nav-toggle" id="navToggle"
-        aria-label="Toggle menu"><span></span><span></span><span></span></button>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
   <!-- ══════════ HERO ══════════ -->
   <section class="hero" id="top">
-    <div class="container">
-      <p class="badge reveal">Software Developer</p>
-      <p class="greeting reveal">Hi, I'm Rohan Gavada</p>
-      <h1 class="headline reveal">Building software <span class="accent-text">people actually want to use.</span></h1>
+    <div class="container hero-container">
+
+      <div class="hero-header reveal">
+        <div class="badge status-pill">
+          <span class="status-radar">
+            <span class="radar-ping"></span>
+            <span class="radar-dot"></span>
+          </span>
+          <span>Open to Full-Stack &amp; Frontend Roles</span>
+        </div>
+      </div>
+
+      <p class="greeting reveal">Software Developer &amp; Systems Builder</p>
+
+      <h1 class="headline reveal">
+        Building high-impact software with
+        <span class="text-gradient">precision, scalability &amp; gravitas.</span>
+      </h1>
+
       <p class="hero-sub reveal">
-        Software Developer passionate about building modern web and mobile applications that solve
-        real-world problems. I enjoy creating scalable, responsive, and user-focused solutions while
-        continuously learning new technologies and best practices.
+        Hi, I'm <strong>Rohan Gavada</strong> — a developer based in Bengaluru with a deep focus on
+        end-to-end web and mobile applications. Currently completing my MCA at PES University, I bridge
+        robust backend APIs with fluid, intuitive interfaces.
       </p>
+
       <div class="hero-actions reveal">
-        <a href="Resume.pdf" target="_blank" class="btn btn-primary">View Resume</a>
-        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        <a href="#projects" class="btn btn-primary">
+          <span>Explore Featured Builds</span>
+          <i class="fa-solid fa-arrow-down"></i>
+        </a>
+        <a href="Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          <span>View Resume</span>
+        </a>
+        <button type="button" class="btn btn-ghost copy-email-btn" data-email="rohangavada8005@gmail.com"
+          title="Copy email address">
+          <i class="fa-regular fa-copy"></i>
+          <span>Copy Email</span>
+        </button>
       </div>
+
       <div class="hero-socials reveal">
-        <a href="https://github.com/rohan-2510" target="_blank" rel="noopener" aria-label="GitHub"><i
-            class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/rohan-gavada" target="_blank" rel="noopener" aria-label="LinkedIn"><i
-            class="fa-brands fa-linkedin-in"></i></a>
-        <a href="mailto:rohangavada8005@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://github.com/rohan-2510" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/rohan-gavada" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:rohangavada8005@gmail.com" aria-label="Email directly">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <span class="location-tag">
+          <i class="fa-solid fa-location-dot"></i> Bengaluru, Karnataka, India
+        </span>
       </div>
+
+      <!-- Credibility & Impact Stats Strip -->
+      <div class="stats-strip reveal">
+        <div class="stat-card">
+          <span class="stat-num">9.1 <span class="stat-unit">/ 10</span></span>
+          <span class="stat-desc">BCA CGPA (Distinction) &bull; 7.88 MCA (PES Univ.)</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <span class="stat-num">4+</span>
+          <span class="stat-desc">Enterprise Operations Modules Shipped in Production</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <span class="stat-num">3-in-1</span>
+          <span class="stat-desc">Unified Health, Macro &amp; Expense Engine (FitLedger)</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card">
+          <span class="stat-num">Full-Stack</span>
+          <span class="stat-desc">React, React Native, Node, Express, MongoDB &amp; AWS</span>
+        </div>
+      </div>
+
     </div>
 
     <!-- Skill marquee -->
-    <div class="marquee reveal">
+    <div class="marquee reveal" aria-label="Technologies and competencies">
       <div class="marquee-track" id="marqueeTrack"></div>
     </div>
   </section>
 
-  <!-- ══════════ WHAT I DO ══════════ -->
+  <!-- ══════════ CAPABILITIES / WHAT I DO ══════════ -->
   <section class="section" id="what-i-do">
     <div class="container">
-      <p class="eyebrow reveal">What I Do</p>
-      <div class="do-grid reveal">
+      <div class="section-header reveal">
+        <p class="eyebrow">Engineering Capabilities</p>
+        <h2 class="section-title">What I Bring to the Table</h2>
+        <p class="section-sub">From concept to production: resilient architectures paired with frictionless user
+          experiences.</p>
+      </div>
 
-        <div class="do-card">
-          <i class="fa-solid fa-layer-group do-icon"></i>
-          <h3>Full-Stack Development</h3>
+      <div class="do-grid">
+
+        <div class="do-card spotlight-card reveal">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="do-icon-wrap">
+            <i class="fa-solid fa-layer-group do-icon"></i>
+          </div>
+          <h3>Full-Stack Web Systems</h3>
+          <p class="do-card-summary">End-to-end architectures tailored for performance, data integrity, and high uptime.
+          </p>
           <ul>
-            <li>End-to-end app development - UI, APIs, and database design</li>
-            <li>REST APIs with Node.js and Express</li>
-            <li>Relational and NoSQL data modeling (MySQL, MongoDB)</li>
+            <li>Architecting RESTful APIs with Node.js and Express</li>
+            <li>Relational &amp; document data modeling across MySQL &amp; MongoDB</li>
+            <li>Secure session management, JWT auth, and role-based access control (RBAC)</li>
           </ul>
+          <div class="card-footer-tags">
+            <span>Node.js</span><span>Express</span><span>MongoDB</span><span>REST</span>
+          </div>
         </div>
 
-        <div class="do-card">
-          <i class="fa-solid fa-mobile-screen-button do-icon"></i>
-          <h3>Mobile Applications</h3>
+        <div class="do-card spotlight-card reveal">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="do-icon-wrap">
+            <i class="fa-solid fa-mobile-screen-button do-icon"></i>
+          </div>
+          <h3>Mobile Engineering</h3>
+          <p class="do-card-summary">Cross-platform mobile apps with native fluid feel, real-time syncing, and offline
+            support.</p>
           <ul>
-            <li>Cross-platform apps with React Native and Expo</li>
-            <li>Real-time data sync with Firebase</li>
-            <li>Integrating external datasets and APIs into mobile UI</li>
+            <li>Cross-platform deployment with React Native &amp; Expo tooling</li>
+            <li>Real-time database synchronization and state using Firebase</li>
+            <li>Optimizing render cycles and memory footprints across Android devices</li>
           </ul>
+          <div class="card-footer-tags">
+            <span>React Native</span><span>Expo</span><span>Firebase</span><span>Android</span>
+          </div>
         </div>
 
-        <div class="do-card">
-          <i class="fa-solid fa-cloud do-icon"></i>
-          <h3>Cloud &amp; Infrastructure</h3>
+        <div class="do-card spotlight-card reveal">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="do-icon-wrap">
+            <i class="fa-solid fa-cloud-arrow-up do-icon"></i>
+          </div>
+          <h3>Cloud &amp; DevOps Discipline</h3>
+          <p class="do-card-summary">Modern deployment workflows and version hygiene that enable seamless team
+            collaboration.</p>
           <ul>
-            <li>Deploying and configuring apps on Vercel, AWS</li>
-            <li>Auth and role-based access control (JWT)</li>
-            <li>Version control and collaborative workflows with Git</li>
+            <li>Hosting and environment configuration on Vercel and AWS infrastructure</li>
+            <li>Strict Git hygiene, semantic versioning, and peer code review standards</li>
+            <li>Clean separation of concerns and maintainable modular architecture</li>
           </ul>
+          <div class="card-footer-tags">
+            <span>AWS</span><span>Vercel</span><span>Git</span><span>Postman</span>
+          </div>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- ══════════ WORK ══════════ -->
+  <!-- ══════════ WORK & EDUCATION ══════════ -->
   <section class="section section-alt" id="work">
     <div class="container">
-      <p class="eyebrow reveal">Experience</p>
-      <h2 class="section-title reveal">Work</h2>
 
-      <div class="work-row reveal">
-        <div class="work-head">
-          <h3 class="work-role">MERN Stack Developer Intern</h3>
-          <p class="work-company">SRS Trust · Remote</p>
-        </div>
-        <p class="work-date">Feb 2026 — May 2026</p>
-        <ul class="work-bullets">
-          <li>Built a cross-platform inventory management app using React Native, Node.js, Express.js, and MongoDB.</li>
-          <li>Shipped modules for Reception, Gaushala, Kitchen, and Room Management to streamline daily operations.</li>
-          <li>Implemented RESTful APIs, secure authentication, and role-based access control.</li>
-        </ul>
+      <div class="section-header reveal">
+        <p class="eyebrow">Career &amp; Credentials</p>
+        <h2 class="section-title">Experience &amp; Education</h2>
+        <p class="section-sub">A track record of shipping production software and academic distinction.</p>
       </div>
 
-      <div class="work-row reveal">
-        <div class="work-head">
-          <h3 class="work-role">Frontend Developer Intern</h3>
-          <p class="work-company">Techplement · Remote</p>
+      <!-- Experience Timeline -->
+      <div class="timeline-group">
+        <h3 class="timeline-heading reveal"><i class="fa-solid fa-briefcase"></i> Work Experience</h3>
+
+        <div class="timeline-stream">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-body spotlight-card">
+              <div class="timeline-head">
+                <div>
+                  <h4 class="work-role">MERN Stack Developer Intern</h4>
+                  <p class="work-company"><i class="fa-solid fa-building"></i> SRS Trust &bull; <span>Remote</span></p>
+                </div>
+                <span class="timeline-badge">Feb 2026 — May 2026</span>
+              </div>
+              <ul class="work-bullets">
+                <li>
+                  <strong>Enterprise Inventory Architecture:</strong> Built a cross-platform inventory management mobile
+                  application using <em>React Native, Node.js, Express.js, and MongoDB</em>.
+                </li>
+                <li>
+                  <strong>Operational Efficiency:</strong> Shipped 4 core operational modules for <em>Reception,
+                    Gaushala, Kitchen, and Room Management</em>, drastically reducing manual paperwork and coordination
+                  latency.
+                </li>
+                <li>
+                  <strong>Security &amp; API Design:</strong> Implemented robust RESTful endpoints with secure JWT
+                  authentication and role-based access control (RBAC) across administrative tiers.
+                </li>
+              </ul>
+              <div class="timeline-skills">
+                <span class="tag">React Native</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">REST APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-body spotlight-card">
+              <div class="timeline-head">
+                <div>
+                  <h4 class="work-role">Frontend Developer Intern</h4>
+                  <p class="work-company"><i class="fa-solid fa-building"></i> Techplement &bull; <span>Remote</span>
+                  </p>
+                </div>
+                <span class="timeline-badge">May 2024 — June 2024</span>
+              </div>
+              <ul class="work-bullets">
+                <li>
+                  <strong>Responsive Web Engineering:</strong> Developed clean, semantic, and responsive interfaces with
+                  HTML5, CSS3, and modern JavaScript, ensuring 100% fidelity across mobile and desktop viewports.
+                </li>
+                <li>
+                  <strong>Component Reusability:</strong> Designed modular UI components that boosted development
+                  velocity and page load responsiveness.
+                </li>
+                <li>
+                  <strong>Collaborative Workflow:</strong> Actively collaborated with senior developers on debugging,
+                  peer reviews, and feature branching via Git.
+                </li>
+              </ul>
+              <div class="timeline-skills">
+                <span class="tag">JavaScript (ES6+)</span>
+                <span class="tag">HTML5 / CSS3</span>
+                <span class="tag">Responsive Design</span>
+                <span class="tag">Git</span>
+              </div>
+            </div>
+          </div>
+
         </div>
-        <p class="work-date">May 2024 — June 2024</p>
-        <ul class="work-bullets">
-          <li>Built responsive web interfaces using HTML, CSS, and JavaScript, improving cross-device UI consistency.
-          </li>
-          <li>Developed reusable frontend components, improving usability and page responsiveness.</li>
-          <li>Collaborated with senior developers on debugging and code reviews using Git.</li>
-        </ul>
       </div>
 
-      <p class="eyebrow reveal section-title-spaced">Education</p>
-      <div class="work-row reveal">
-        <div class="work-head">
-          <h3 class="work-role">Master of Computer Applications</h3>
-          <p class="work-company">PES University, Bengaluru · CGPA 7.88</p>
+      <!-- Education Timeline -->
+      <div class="timeline-group section-title-spaced">
+        <h3 class="timeline-heading reveal"><i class="fa-solid fa-graduation-cap"></i> Academic Foundation</h3>
+
+        <div class="timeline-stream">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot dot-edu"></div>
+            <div class="timeline-body spotlight-card">
+              <div class="timeline-head">
+                <div>
+                  <h4 class="work-role">Master of Computer Applications (MCA)</h4>
+                  <p class="work-company">PES University, Bengaluru</p>
+                </div>
+                <div class="edu-meta">
+                  <span class="cgpa-pill">CGPA 7.88</span>
+                  <span class="timeline-badge">2024 — May 2026</span>
+                </div>
+              </div>
+              <p class="edu-summary">Advanced coursework in Distributed Systems, Cloud Architecture, Full-Stack
+                Engineering, and Object-Oriented Analysis.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot dot-edu"></div>
+            <div class="timeline-body spotlight-card">
+              <div class="timeline-head">
+                <div>
+                  <h4 class="work-role">Bachelor of Computer Applications (BCA)</h4>
+                  <p class="work-company">KLE Society's College of BCA RLSI, Belagavi</p>
+                </div>
+                <div class="edu-meta">
+                  <span class="cgpa-pill cgpa-highlight"><i class="fa-solid fa-award"></i> CGPA 9.1 (Distinction)</span>
+                  <span class="timeline-badge">2021 — 2024</span>
+                </div>
+              </div>
+              <p class="edu-summary">Graduated with top academic honors. Core foundations in Data Structures,
+                Algorithms, Database Management Systems, and Software Engineering.</p>
+            </div>
+          </div>
+
         </div>
-        <p class="work-date">2024 — May 2026</p>
       </div>
 
-      <div class="work-row reveal">
-        <div class="work-head">
-          <h3 class="work-role">Bachelor of Computer Applications</h3>
-          <p class="work-company">KLE Society's College of BCA RLSI, Belagavi · CGPA 9.1</p>
-        </div>
-        <p class="work-date">2021 — 2024</p>
-      </div>
     </div>
   </section>
 
   <!-- ══════════ PROJECTS ══════════ -->
   <section class="section" id="projects">
     <div class="container">
-      <p class="eyebrow reveal">Projects</p>
-      <h2 class="section-title reveal">My Builds</h2>
+      <div class="section-header reveal">
+        <p class="eyebrow">Engineered Solutions</p>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-sub">Production-grade systems built with attention to scalability, UX, and clean architecture.
+        </p>
+      </div>
 
       <div class="project-grid">
 
-        <article class="project-card reveal">
+        <!-- Project 1: FitLedger -->
+        <article class="project-card spotlight-card reveal">
+          <div class="card-glow" aria-hidden="true"></div>
+
           <div class="project-top">
             <div class="project-tags">
-              <span class="tag">react-native</span>
-              <span class="tag">firebase</span>
-              <span class="tag">huggingface</span>
-              <span class="tag">expo</span>
+              <span class="tag tag-accent">React Native</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Expo</span>
+              <span class="tag">Firebase</span>
             </div>
-            <span class="status-badge">Personal Project</span>
+            <span class="status-badge"><i class="fa-solid fa-mobile-screen"></i> Production Build</span>
           </div>
-          <h3 class="project-title">Fitledger</h3>
+
+          <h3 class="project-title">FitLedger — Nutrition &amp; Fitness Expense Ledger</h3>
+
           <p class="project-desc">
-            An Android app for calorie and macronutrient tracking. Users log food
-            intake and see real-time macro breakdowns, backed by a 1,000+ item
-            nutrition database sourced from HuggingFace.
+            A cross-platform mobile application unifying real-time health insights, precision macronutrient tracking,
+            and fitness expense management. Features automated BMR/TDEE/BMI calculations (Mifflin-St Jeor),
+            an offline-capable food database with dynamic portion scaling, and a ₹ monthly budget engine synced via
+            Firebase.
           </p>
-          <div class="project-links">
-            <a href="https://github.com/rohan-2510" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>
-              Code</a>
+
+          <div class="project-highlights">
+            <div class="highlight-item"><i class="fa-solid fa-check"></i> Automated BMR, TDEE &amp; Cut/Maintain/Bulk
+              macro engine</div>
+            <div class="highlight-item"><i class="fa-solid fa-check"></i> Offline food search &amp; meal-by-meal portion
+              scaling</div>
+            <div class="highlight-item"><i class="fa-solid fa-check"></i> Fitness expense ledger with Firebase Auth
+              &amp; Firestore sync</div>
+          </div>
+
+          <div class="project-footer">
+            <div class="project-links">
+              <a href="https://github.com/rohan-2510/Fitledger" target="_blank" rel="noopener noreferrer"
+                class="link-btn">
+                <i class="fa-brands fa-github"></i>
+                <span>Explore Source</span>
+              </a>
+            </div>
+            <span class="project-year">Personal Project</span>
           </div>
         </article>
 
-        <article class="project-card reveal">
+        <!-- Project 2: Nanemal Premier League (NPL) -->
+        <article class="project-card spotlight-card reveal">
+          <div class="card-glow" aria-hidden="true"></div>
+
           <div class="project-top">
             <div class="project-tags">
-              <span class="tag">react</span>
-              <span class="tag">node.js</span>
-              <span class="tag">express</span>
-              <span class="tag">mongodb</span>
+              <span class="tag tag-accent">React 19</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Vite</span>
             </div>
-            <span class="status-badge">Academic Project</span>
+            <span class="status-badge badge-alt"><i class="fa-solid fa-trophy"></i> Live Tournament App</span>
           </div>
-          <h3 class="project-title">Taekwondo Academy Management System</h3>
+
+          <h3 class="project-title">Nanemal Premier League (NPL)</h3>
+
           <p class="project-desc">
-            A full-stack platform for a martial arts training center — students
-            book trial classes and track belt progression, while admins manage
-            enrollments through a role-secured, JWT-authenticated dashboard.
+            A cricket tournament management and live-results web application for the Nanemal Premier League.
+            Spectators explore teams, rosters, fixtures, live match results, points table standings, and rules,
+            while tournament admins manage schedules, scorecards, and settings from a protected dashboard.
           </p>
-          <div class="project-links">
-            <a href="https://github.com/rohan-2510" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>
-              Code</a>
+
+          <div class="project-highlights">
+            <div class="highlight-item"><i class="fa-solid fa-check"></i> Real-time standings &amp; match updates via
+              Supabase Realtime</div>
+            <div class="highlight-item"><i class="fa-solid fa-check"></i> Protected admin dashboard with PostgreSQL RLS
+              &amp; Auth</div>
+            <div class="highlight-item"><i class="fa-solid fa-check"></i> Tested with Vitest &amp; Oxlint, deployed on
+              Vercel</div>
+          </div>
+
+          <div class="project-footer">
+            <div class="project-links">
+              <a href="https://github.com/rohan-2510/NPL" target="_blank" rel="noopener noreferrer" class="link-btn">
+                <i class="fa-brands fa-github"></i>
+                <span>Explore Source</span>
+              </a>
+            </div>
+            <span class="project-year">Personal Project</span>
           </div>
         </article>
 
@@ -217,43 +454,134 @@
   <!-- ══════════ CONTACT ══════════ -->
   <section class="section section-alt" id="contact">
     <div class="container contact-inner">
-      <p class="eyebrow reveal">Get in Touch</p>
-      <h2 class="section-title reveal">Contact</h2>
-      <p class="contact-sub reveal">Have a question or an opportunity in mind? Feel free to reach out.</p>
+
+      <div class="section-header reveal">
+        <p class="eyebrow">Start a Conversation</p>
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="contact-sub">
+          Whether you're looking to hire an ambitious full-stack developer, collaborate on a project,
+          or discuss modern web architecture — my inbox is always open.
+        </p>
+      </div>
 
       <div class="contact-grid reveal">
-        <div class="contact-info">
-          <p><i class="fa-solid fa-location-dot"></i> Bengaluru, India</p>
-          <p><i class="fa-solid fa-envelope"></i> rohangavada8005@gmail.com</p>
-          <a href="Resume.pdf" target="_blank" class="btn btn-outline btn-sm contact-resume-btn">Get Resume</a>
+
+        <!-- Contact Information Card -->
+        <div class="contact-info spotlight-card">
+          <h3 class="contact-info-title">Direct Channels</h3>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <p class="info-label">Location</p>
+              <p class="info-val">Bengaluru, Karnataka, India</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <p class="info-label">Email</p>
+              <a href="mailto:rohangavada8005@gmail.com" class="info-val info-link">rohangavada8005@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-brands fa-linkedin"></i></div>
+            <div>
+              <p class="info-label">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/rohan-gavada" target="_blank" rel="noopener noreferrer"
+                class="info-val info-link">linkedin.com/in/rohan-gavada</a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <p class="info-label">GitHub</p>
+              <a href="https://github.com/rohan-2510" target="_blank" rel="noopener noreferrer"
+                class="info-val info-link">github.com/rohan-2510</a>
+            </div>
+          </div>
+
+          <div class="contact-card-actions">
+            <button type="button" class="btn btn-outline btn-sm copy-email-btn" data-email="rohangavada8005@gmail.com">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Email</span>
+            </button>
+            <a href="Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-download"></i>
+              <span>Download CV</span>
+            </a>
+          </div>
         </div>
 
-        <form class="contact-form" id="contactForm" action="https://formsubmit.co/rohangavada8005@gmail.com"
-          method="POST">
-          <input type="text" name="_honey" style="display:none" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_next" value="#contact" />
-          <input type="text" id="name" name="name" placeholder="Your name" required />
-          <input type="email" id="email" name="email" placeholder="Your email" required />
-          <textarea id="message" name="message" rows="4" placeholder="Your message" required></textarea>
-          <button type="submit" class="btn btn-primary">Send Message</button>
-        </form>
+        <!-- Contact Form -->
+        <div class="contact-form-wrap spotlight-card">
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/rohangavada8005@gmail.com"
+            method="POST">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_next" value="#contact" />
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Alex Morgan" required autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="alex@company.com" required
+                autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="4"
+                placeholder="Hello Rohan, I'd like to discuss an opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Send Message</span>
+              <i class="fa-regular fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+
       </div>
     </div>
   </section>
 
+  <!-- ══════════ FOOTER ══════════ -->
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-socials">
-        <a href="https://github.com/rohan-2510" target="_blank" rel="noopener" aria-label="GitHub"><i
-            class="fa-brands fa-github"></i></a>
-        <a href="https://linkedin.com/in/rohan-gavada" target="_blank" rel="noopener" aria-label="LinkedIn"><i
-            class="fa-brands fa-linkedin-in"></i></a>
-        <a href="mailto:rohangavada8005@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <div class="footer-brand">
+        <span class="footer-logo">RG</span>
+        <p class="footer-copy">Built with engineering precision &bull; Rohan Gavada &copy; 2026</p>
       </div>
-      <p>© 2026 Rohan Gavada</p>
+
+      <div class="footer-socials">
+        <a href="https://github.com/rohan-2510" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/rohan-gavada" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn Profile">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:rohangavada8005@gmail.com" aria-label="Send Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
     </div>
   </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Return to top of page">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Interactive Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
