@@ -1,15 +1,3 @@
-/* ════════════════════════════════════════════════
-   PORTFOLIO WITH GRAVITAS — SCRIPT.JS
-   Author: Rohan Gavada
-   Features:
-   - Interactive mouse spotlight on cards
-   - Active section scrollspy
-   - Mobile navigation drawer
-   - Infinite skill marquee track
-   - One-click copy email with toast feedback
-   - Scroll-to-top handler
-   - IntersectionObserver reveal animations
-   ════════════════════════════════════════════════ */
 
 (function () {
   'use strict';
@@ -63,7 +51,7 @@
   /* ── 3. Skill Marquee Infinite Stream ───────────── */
   const skills = [
     'react', 'nodejs', 'express', 'mongodb', 'mysql', 'python',
-    'js', 'aws', 'firebase', 'git', 'html', 'css', 'postman'
+    'js', 'aws', 'firebase', 'git', 'html', 'css',
   ];
 
   const labels = {
@@ -79,7 +67,6 @@
     git: 'Git & GitHub',
     html: 'HTML5',
     css: 'CSS3',
-    postman: 'Postman'
   };
 
   const track = document.getElementById('marqueeTrack');
